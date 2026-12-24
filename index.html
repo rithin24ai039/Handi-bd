@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>For You · A Birthday Surprise</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<main>
+  <canvas id="room" aria-label="Birthday cake and present"></canvas>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <button id="sound" aria-label="Enable sound" title="Enable sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="waves" d="M16 9q3 3 0 6m3-9q6 6 0 12"/><path id="mute" d="m16 10 5 5m0-5-5 5"/></svg></button>
+  <form id="lock" class="paper" hidden>
+    <svg class="mail" viewBox="0 0 120 90" aria-hidden="true">
+      <g fill="#de9846"><path id="star" d="M12 25Q13 15 20 15Q13 14 12 5Q11 14 4 15Q11 16 12 25"/><use href="#star" x="94" y="13"/><use href="#star" x="2" y="48"/></g>
+      <g transform="rotate(-9 60 48)" stroke="#ce635b" stroke-linejoin="round">
+      <rect x="21" y="24" width="78" height="51" rx="5" fill="#ffc1ae"/>
+      <path d="M22 73L60 43L98 73" fill="#ffd3bc"/><path d="M22 26L60 56L98 26Z" fill="#ffead5"/>
+      <path d="M60 63C32 44 53 36 60 46C67 36 88 44 60 63" fill="#cf2349"/></g>
+    </svg>
+    <small>Just between us</small>
+    <h1>What special name do I call you in our chats?</h1>
+    <input id="answer" aria-label="Your answer" autocomplete="off" placeholder="Your answer" maxlength="60" enterkeyhint="go">
+    <p id="hint" role="alert"></p>
+    <button class="action">Unlock my surprise <span>→</span></button>
+  </form>
+  <section id="notice" aria-live="polite" hidden><h2 id="prompt"></h2><strong id="count"></strong></section>
+  <button id="turn" class="action" hidden>Turn Right →</button>
+  <article id="letter" class="paper" hidden>
+    <small>♥ &nbsp; A birthday letter &nbsp; ♥</small><h1>My love,</h1>
+    <!-- CUSTOMIZE THE TWO STANZAS HERE -->
+    <p>I know your smile before I see it,<br>that little pause before you laugh.<br>It slips through miles of midnight quiet<br>and warms the room on my behalf.</p>
+    <p>Today I’ll light a candle here,<br>and you can wish upon its flame.<br>For one small breath, the miles between us<br>will fit inside your whispered name.</p>
+    <em>Happy birthday, love.</em>
+    <button class="action" id="next">Next <span>→</span></button>
+  </article>
+  <section id="final" hidden><h1>Come sorry 😅</h1><p>Come to the chat and send me 111</p></section>
+  <div id="shade"></div>
+</main>
+</body>
+</html>
